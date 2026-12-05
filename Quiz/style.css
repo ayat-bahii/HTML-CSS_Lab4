@@ -1,0 +1,209 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: antiquewhite;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.main-container{
+    background-color:floralwhite;
+    width: 700px;
+    border-radius: 25px;
+    box-shadow: 10px 10px 15px #6c0928;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+}
+.nav{
+    background: linear-gradient(135deg, rgb(51, 52, 148),rgba(19, 21, 151, 0.692));
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    border-radius: 25px;
+}
+.row1{
+    display: flex;
+    width: 100%;
+}
+.icon{
+    aspect-ratio: 1/1;
+    padding: 15px;
+    margin: 10px;
+    background-color: rgb(251, 213, 21);
+    border-radius: 17px;
+    border: 2px solid  rgb(251, 193, 21);
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+    rotate: -10deg;
+}
+
+.title h1{
+    color:floralwhite;
+    padding: 4px;
+}
+.subtitle{
+    color: rgb(236, 235, 231,0.5);
+    padding: 4px;
+}
+
+.row2{
+    display: flex;
+    justify-content: space-between;
+}
+.questions{
+    padding: 4px;
+    margin: 2px;
+    background-color: rgba(241, 198, 197, 0.754);
+    color:floralwhite;
+    border-radius: 15px;
+    border: 2px solid rgb(255, 167, 152,0.6);
+    font-family:'Times New Roman', Times, serif;
+}
+.timer{
+    padding: 4px;
+    margin: 2px;
+    background-color: rgba(228, 59, 56, 0.754);
+    color:floralwhite;
+    border-radius: 15px;
+    border: 2px solid rgb(255, 167, 152,0.6);
+    font-family:'Times New Roman', Times, serif;
+}
+.score{
+    padding: 4px;
+    margin: 2px;
+    background-color: rgba(241, 198, 197, 0.754);
+    color:floralwhite;
+    border-radius: 15px;
+    border: 2px solid rgb(255, 167, 152,0.6);
+    font-family:'Times New Roman', Times, serif;
+}
+
+.progress{
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+}
+
+.Quiz h2{
+    padding: 5px;
+    text-align: center;
+}
+
+ul>li{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    list-style: none;
+    padding: 12px;
+    margin: 10px;
+    background-color: floralwhite;
+    border: 2px solid rgba(170, 170, 170, 0.755);
+    border-radius: 15px;
+}
+
+
+
+.A{
+    display: inline-flex;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(80, 116, 234, 0.892);
+    color: antiquewhite;
+    border-radius: 10px;
+    border: 2px solid  rgb(46, 105, 199);
+    text-align: center;
+    font-weight: bold;
+}
+
+.B{
+    display: inline-flex;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(5, 88, 26, 0.794);
+    color: antiquewhite;
+    border-radius: 10px;
+    border: 2px solid  rgb(4, 72, 20);
+    text-align: center;
+    font-weight: bold;
+}
+
+.C{
+    display: inline-flex;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(251, 213, 21, 0.785);
+    border-radius: 10px;
+    border: 2px solid  rgb(251, 193, 21);
+    text-align: center;
+    font-weight: bold;
+}
+
+.D{
+    display: inline-flex;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(189, 54, 20, 0.837);
+    color: antiquewhite;
+    border-radius: 10px;
+    border: 2px solid  rgb(196, 48, 22);
+    text-align: center;
+    font-weight: bold;
+}
+
+input[type="radio"] {
+    margin-left: auto;
+}
+
+.end{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 15px;
+}
+.Submit{
+   background: linear-gradient(135deg, rgb(51, 52, 148),rgba(19, 21, 151, 0.692));
+   border: 3px solid rgb(38, 38, 104);
+   border-radius: 17px;
+   color: antiquewhite;
+   padding: 10px;
+   margin: 5px;
+   font-weight: bold;
+   cursor: pointer;
+   margin-left: auto;
+}
+
+.Submit:hover{
+    background: linear-gradient(200deg, rgb(51, 52, 148),rgba(19, 21, 151, 0.692));
+}
+
+.Next{
+   background-color: rgba(253, 233, 206, 0.86);
+   border: 3px solid rgb(255, 214, 127);
+   color: darkslateblue;
+   border-radius: 17px;
+   padding: 10px;
+   margin: 5px;
+   font-weight: bold;
+   cursor: pointer;
+}
+
+.Next:hover{
+    background-color: rgb(238, 198, 144);
+}

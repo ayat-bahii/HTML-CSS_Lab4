@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="main-container">
+       <div class="nav"> 
+           <div class="row1">
+               <div class="icon">?</div>
+               <div class="title">
+                   <h1>Knowledge Challenge</h1>
+                   <p class="subtitle">Web Basics</p>
+               </div>
+            </div>
+            <div class="row2">
+                <div class="questions">Question 1 of 10</div>
+                <div class="timer">⏱️ 00:00</div>
+                <div class="score">🌟 Score 0</div>
+            </div>
+        </div>
+        <div class="content">
+            <div class="progress">
+                <label for="task-progress">progress</label>
+                <progress id="task-progress" value="10" max="100">10%</progress>
+            </div>
+            <div class="Quiz">
+                <h2>Which language is used to structure web page?</h2>
+                <ul>
+                    <li>
+                        <span class="A">A</span>
+                        <label for="A">CSS</label>
+                        <input type="radio" id="A"  name="answer" value="CSS">
+                    </li>
+                    <li> 
+                        <span class="B">B</span>
+                        <label for="B">HTML</label>
+                        <input type="radio" id="B" name="answer" value="HTML" >
+                    </li>
+                    <li>
+                        <span class="C">C</span>
+                        <label for="C">JavaScript</label>
+                        <input type="radio" id="C" name="answer" value="JavaScript">
+                    </li>
+                    <li>
+                        <span class="D">D</span>
+                        <label for="D">python</label>
+                        <input type="radio" id="D"  name="answer" value="Python">
+                    </li>
+                </ul>
+            </div>
+            <div class="end">
+                <button class="Next">Next Question</button>
+                <button class="Submit">Submit Answer</button>
+            </div>
+
+        </div>
+        
+    </main>
+</body>
+</html>

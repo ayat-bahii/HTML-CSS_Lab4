@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: antiquewhite;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.game-container {
+    background-color:floralwhite;
+    width: 510px;
+    padding: 40px 25px;
+    border-radius: 25px;
+    box-shadow: 10px 10px 15px #6c0928;
+    text-align: center;
+}
+
+
+h1 {
+    font-size: 38px;
+    color: rgb(99, 198, 232);
+    margin-bottom: 5px;
+}
+
+h1 span {
+    color: rgb(252, 132, 152);
+}
+
+.subtitle {
+    color: gray;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.stat {
+    flex: 1;
+    padding: 12px 5px;
+    border-radius: 15px;
+    border: 2px solid;
+}
+
+.stat h4 {
+    font-size: 12px;
+    color: gray;
+    margin-bottom: 5px;
+}
+
+.stat p {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.moves {
+    background-color:rgb(255, 229, 233);
+    border-color: rgb(254, 191, 206);
+    color: palevioletred;
+}
+
+.time {
+    background-color:rgb(231, 231, 254);
+    border-color: rgb(176, 176, 251);
+    color: rgb(66, 66, 218);
+}
+
+.matched {
+    background-color: rgb(227, 254, 238);
+    border-color: rgb(162, 249, 197);
+    color: rgb(50, 198, 109);
+}
+
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.card {
+    aspect-ratio: 1 / 1;
+    background: linear-gradient(135deg, rgb(51, 52, 148),rgba(19, 21, 151, 0.692));
+    border-radius: 17px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    font-size: 38px;
+    font-weight: bold;
+
+    box-shadow: 6px 6px 8px rgba(10, 12, 46);
+    cursor: pointer;
+
+}
+
+
+
+.restart {
+    margin-top: 20px;
+    padding: 12px 35px;
+    border: none;
+    border-radius: 25px;
+    background-color: palevioletred;
+    box-shadow: 6px 6px 8px rgb(125, 34, 64);
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.info{
+    margin-top: 20px;
+    padding: 12px 20px;
+    background-color: antiquewhite;
+    border: dashed rgb(255, 198, 123);
+    border-radius: 15px;
+}
+
+.info p{
+    color: rgb(249, 148, 16);
+    text-align: left;
+    font-weight: bold;
+    padding-top: 10px;
+}
+ol{
+    text-align: left;
+    padding: 10px;
+}
+ol>li{
+    color: rgb(103, 98, 98);
+}
+
